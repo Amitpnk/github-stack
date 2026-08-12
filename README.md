@@ -2,3 +2,4 @@
 
 1. I implemented the database
 2. I created the api endpoints
+    2.1 setup for get end point
